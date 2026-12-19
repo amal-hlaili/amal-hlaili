@@ -41,7 +41,7 @@ public class Amal {
     String major    = "Artificial Intelligence";
     String location = "Tunisia 🇹🇳";
 
-    String[] code   = {"Java", "Python", "JavaScript"};
+    String[] code   = {"Python", "Java", "C/C++", "PHP", "JS"};
     String[] loves  = {"Design patterns",
                        "Creative UI",
                        "Photography 📸",
@@ -63,7 +63,24 @@ public class Amal {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css,git,github,idea,vscode&theme=dark&perline=9" alt="Tech stack" />
+**💻 Languages**<br/>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,py,php,js,html,css&theme=dark" alt="Languages" />
+
+**🌐 Frameworks & libraries**<br/>
+<img src="https://skillicons.dev/icons?i=django,qt&theme=dark" alt="Django, Qt" /><br/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+<img src="https://img.shields.io/badge/SDL_1.2-1A1B27?style=for-the-badge" alt="SDL 1.2" />
+<img src="https://img.shields.io/badge/Qt_Designer-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt Designer" />
+
+**🗄️ Databases**<br/>
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" /><br/>
+<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge" alt="Oracle" />
+
+**🎨 Design**<br/>
+<img src="https://skillicons.dev/icons?i=ai,ps&theme=dark" alt="Illustrator, Photoshop" />
+
+**🧰 Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,idea,vscode&theme=dark" alt="Tools" />
 
 </div>
 
@@ -104,15 +121,47 @@ A **tech e-commerce website**: product catalog, services and an animated login w
 
 <div align="center">
 
+<table>
+<tr><td align="center">
+<br/>
 <h3><i>“Your favorite quote goes here.”</i></h3>
+<sub>— Amal</sub>
+<br/><br/>
+</td></tr>
+</table>
 
-I capture moments through my lens and put feelings into words.
-
-<a href="https://www.instagram.com/wish_._for"><img src="https://img.shields.io/badge/@wish__.__for-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram wish_._for" /></a>
-<a href="https://www.instagram.com/a_ray_._of_hope"><img src="https://img.shields.io/badge/@a__ray__.__of__hope-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram a_ray_._of_hope" /></a>
-<a href="https://open.substack.com/pub/hopiiee"><img src="https://img.shields.io/badge/Substack-hopiiee-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack hopiiee" /></a>
+<i>Code is how I build. Photos and words are how I feel.</i>
 
 </div>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+
+### 📷 Through my lens
+Moments, light and little details I don't want to forget.
+
+<a href="https://www.instagram.com/wish_._for"><img src="https://img.shields.io/badge/@wish__.__for-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram wish_._for" /></a>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### 🌅 Words of hope
+Short quotes and thoughts to brighten someone's day.
+
+<a href="https://www.instagram.com/a_ray_._of_hope"><img src="https://img.shields.io/badge/@a__ray__.__of__hope-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram a_ray_._of_hope" /></a>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### ✍️ My writing
+Longer texts and reflections, straight from the heart.
+
+<a href="https://open.substack.com/pub/hopiiee"><img src="https://img.shields.io/badge/Substack-hopiiee-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack hopiiee" /></a>
+
+</td>
+</tr>
+</table>
 
 ## 📊 GitHub activity
 
@@ -127,6 +176,8 @@ I capture moments through my lens and put feelings into words.
 <a href="https://www.linkedin.com/in/amal-h-laili-213466339"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:amalhlaili8@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://open.substack.com/pub/hopiiee"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack" /></a>
+<a href="https://www.instagram.com/amaaalllhlailiii"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.facebook.com/share/1EZKcHCFVg/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 
 <br/><br/>
 <i>Thanks for stopping by! ✨</i>
