@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7F00FF,50:C026D3,100:00D4FF&height=230&section=header&text=Amal%20Hlaili&fontSize=60&fontColor=ffffff&animation=twinkling&desc=AI%20Engineering%20Student%20%E2%80%A2%20Creative%20Developer%20%E2%80%A2%20Photographer%20%26%20Writer&descSize=17&descAlignY=75" width="100%" alt="Banner" />
+<img src="./banner.svg" width="100%" alt="Banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=C084FC&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Amal+%F0%9F%91%8B;3rd-year+AI+engineering+student+%F0%9F%8E%93;I+turn+design+patterns+into+stories+%F0%9F%A7%A9;Capturing+moments+%F0%9F%93%B8+%26+writing+quotes+%E2%9C%8D%EF%B8%8F" alt="Typing text" />
 
@@ -117,9 +117,6 @@ I capture moments through my lens and put feelings into words.
 ## 📊 GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=amal-hlaili&show_icons=true&theme=tokyonight&hide_border=true&title_color=C084FC&icon_color=00D4FF&bg_color=0D1117" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amal-hlaili&layout=compact&theme=tokyonight&hide_border=true&title_color=C084FC&bg_color=0D1117" alt="Top languages" />
-  <br/>
   <img src="https://streak-stats.demolab.com?user=amal-hlaili&theme=tokyonight&hide_border=true&ring=C084FC&fire=00D4FF&currStreakLabel=C084FC&background=0D1117" alt="Contribution streak" />
 </div>
 
@@ -136,4 +133,4 @@ I capture moments through my lens and put feelings into words.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:C026D3,100:7F00FF&height=120&section=footer" width="100%" alt="" />
+<img src="./footer.svg" width="100%" alt="" />
