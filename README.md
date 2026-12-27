@@ -84,7 +84,8 @@ The **7 structural patterns** explained through a visual, interactive city.
 ### 🧪 Genesis Lab
 The **5 creational patterns** as a 5-day mission with Nova the inventor: mini-labs, UML, Java code and quizzes.
 
-<img src="https://img.shields.io/badge/Coming_soon-30363D?style=for-the-badge" alt="Coming soon" />
+<a href="https://amal-hlaili.github.io/GenesisLab-Patron-De-Creation/"><img src="https://img.shields.io/badge/Live_demo-00B4D8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live demo" /></a>
+<a href="https://github.com/amal-hlaili/GenesisLab-Patron-De-Creation"><img src="https://img.shields.io/badge/Code-7F00FF?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
 
 </td>
 </tr>
