@@ -27,7 +27,7 @@ I love making complex topics **simple, visual and fun**. My favorite projects tu
 
 When I'm not coding, I'm playing **cello** (15 years!), **piano** or **electric guitar**, **capturing moments** or **writing quotes**. ✨
 
-- 🔭 Building educational websites about design patterns
+- 🔭 Just finished a trilogy of educational websites covering all 23 GoF design patterns
 - 🌱 Currently learning: **Machine Learning, Deep Learning** and data analysis with Python
 - 🎯 Looking for: **internship opportunities** in AI and software development
 - ⚡ Fun fact: I've been playing the cello for 15 years, longer than I've been coding!
@@ -67,25 +67,38 @@ public class Amal {
 
 ## 🚀 Featured projects
 
+> 🎓 **The Design Patterns trilogy**: all 23 GoF patterns, told as interactive stories.
+
 <table>
 <tr>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
 
 ### 🏙️ Structure City
-The **7 structural design patterns** (GoF) explained through a visual, interactive city.
+The **7 structural patterns** explained through a visual, interactive city.
 
 <a href="https://github.com/amal-hlaili/StructureCity"><img src="https://img.shields.io/badge/View_project-7F00FF?style=for-the-badge&logo=github&logoColor=white" alt="View project" /></a>
 
 </td>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top" align="center">
 
 ### 🧪 Genesis Lab
-The **5 creational design patterns** told as a story, with mini-labs, UML diagrams, Java code and quizzes.
+The **5 creational patterns** as a 5-day mission with Nova the inventor: mini-labs, UML, Java code and quizzes.
 
 <img src="https://img.shields.io/badge/Coming_soon-30363D?style=for-the-badge" alt="Coming soon" />
 
 </td>
-<td width="33%" valign="top" align="center">
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 🚉 Signal Station
+The **11 behavioral patterns** along a metro line with Milo and Tempo: UML class and sequence diagrams, Java code, quizzes and a final exam.
+
+<a href="https://amal-hlaili.github.io/SignalStation-Patron-De-Comportement/"><img src="https://img.shields.io/badge/Live_demo-00B4D8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live demo" /></a>
+<a href="https://github.com/amal-hlaili/SignalStation-Patron-De-Comportement"><img src="https://img.shields.io/badge/Code-7F00FF?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+
+</td>
+<td width="50%" valign="top" align="center">
 
 ### 🦅 Chambi Eagle
 A **tech e-commerce website**: product catalog, services and an animated login with real-time validation.
